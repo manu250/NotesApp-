@@ -1,0 +1,54 @@
+.note-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.note-card:hover {
+  transform: translateY(-2px);
+}
+
+.note-card.pinned {
+  border-left: 5px solid #fbbc04;
+}
+
+.note-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.note-card-header h3 {
+  margin: 0;
+  color: #202124;
+}
+
+.note-card p {
+  color: #5f6368;
+  font-size: 15px;
+  margin: 10px 0;
+}
+
+.note-card small {
+  font-size: 12px;
+  color: #888;
+}
+
+.actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  margin-left: 5px;
+  transition: transform 0.15s;
+}
+
+.actions button:hover {
+  transform: scale(1.2);
+}
