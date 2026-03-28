@@ -1,4 +1,37 @@
-# Getting Started with Create React App
+# NoteSphere – Notes Management App
+
+## Description
+NoteSphere is a basic full-stack notes management application that allows users to create, view, update, and delete notes.
+
+## Features
+- Create notes
+- Edit notes
+- Delete notes
+- View notes
+- Frontend and backend integration
+
+## Tech Stack
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+
+## What I Practiced
+- CRUD operations
+- API integration
+- React component structure
+- Full-stack application basics
+
+## Installation
+1. Clone the repository
+2. Install dependencies
+3. Start frontend and backend
+
+## Live Demo
+Add your deployed link here
+
+## Screenshots
+Add screenshots here# Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
